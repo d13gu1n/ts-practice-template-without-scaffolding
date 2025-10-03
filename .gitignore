@@ -13,6 +13,8 @@ npm-debug.log*
 # IDE files
 .vscode/
 
-# JS files generated from TS
+# Definition and JS files generated from TS
 *.js
 *.js.map
+*.d.ts
+*.d.ts.map
